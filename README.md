@@ -2,8 +2,8 @@
 
 Static personal site hosted on **GitHub Pages**.
 
-- **Repository:** [github.com/DavisWang/yanny-website](https://github.com/DavisWang/yanny-website)
-- **Live site:** [daviswang.github.io/yanny-website](https://daviswang.github.io/yanny-website/)
+- **Repository:** [github.com/yannywang2025/yanny-website](https://github.com/yannywang2025/yanny-website)
+- **Live site (after Pages is enabled):** [yannywang2025.github.io/yanny-website](https://yannywang2025.github.io/yanny-website/)
 
 Source PDFs (resume, LinkedIn export) stay on your machine only — they are listed in `.gitignore` and are not required for the live site.
 
