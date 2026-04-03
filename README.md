@@ -1,23 +1,11 @@
 # Yanny Wang — portfolio site
 
-Static personal site for GitHub Pages.
+Static personal site hosted on **GitHub Pages**.
 
-## Add your hero photo
+- **Repository:** [github.com/DavisWang/yanny-website](https://github.com/DavisWang/yanny-website)
+- **Live site:** [daviswang.github.io/yanny-website](https://daviswang.github.io/yanny-website/)
 
-Place a vertical photo (Western/varsity gear works well) at:
-
-`images/hero-western.jpg`
-
-Until then, the hero shows initials on a branded fallback.
-
-## Publish on GitHub Pages
-
-1. Create a new repository on GitHub and push this folder (or make this folder the repo root).
-2. In the repo: **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Choose branch **main** (or **master**) and folder **`/ (root)`**, then save.
-
-Your site will be available at `https://<username>.github.io/<repo>/` (project site) or `https://<username>.github.io/` if the repo is named `<username>.github.io`.
+Source PDFs (resume, LinkedIn export) stay on your machine only — they are listed in `.gitignore` and are not required for the live site.
 
 ## Local preview
 
