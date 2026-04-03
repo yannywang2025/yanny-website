@@ -1,0 +1,3 @@
+.DS_Store
+# Keep resume/source PDFs local only (not required for the live site)
+*.pdf
